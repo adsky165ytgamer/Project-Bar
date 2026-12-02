@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pb_primary">#4DB6A5</color>
+    <color name="pb_on_primary">#00201C</color>
+    <color name="pb_launcher_bg">#00695C</color>
+
+    <color name="pb_ripple">#33FFFFFF</color>
+    <color name="pb_panel_secondary">#A9B8B4</color>
+
+    <color name="pb_tool_bg">#2C3B38</color>
+    <color name="pb_tool_icon">#A5E6D9</color>
+    <color name="pb_tool_active_bg">#4DB6A5</color>
+    <color name="pb_tool_active_icon">#00201C</color>
+    <color name="pb_tool_disabled_bg">#2A2D2C</color>
+    <color name="pb_tool_disabled_icon">#6A706F</color>
+
+    <color name="pb_display_bg">#1F2A28</color>
+    <color name="pb_key_number_bg">#34403E</color>
+    <color name="pb_key_number_text">#E3E3E3</color>
+    <color name="pb_key_op_bg">#1F5A52</color>
+    <color name="pb_key_op_text">#BFF3E9</color>
+    <color name="pb_key_equals_bg">#4DB6A5</color>
+    <color name="pb_key_equals_text">#00201C</color>
+    <color name="pb_key_clear_bg">#5C2B28</color>
+    <color name="pb_key_clear_text">#FFB4AB</color>
+</resources>

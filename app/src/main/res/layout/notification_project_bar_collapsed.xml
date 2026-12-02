@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/pb_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="PROJECT BAR"
+            android:textAppearance="@style/TextAppearance.Compat.Notification.Title"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/pb_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Compat.Notification"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Calculator: functional -->
+    <FrameLayout
+        android:id="@+id/tool_calculator"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/bg_tool"
+        android:contentDescription="Calculator">
+
+        <ImageView
+            android:id="@+id/tool_calculator_icon"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_tool_calculator" />
+    </FrameLayout>
+
+    <!-- Search: inactive placeholder -->
+    <FrameLayout
+        android:id="@+id/tool_search"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/bg_tool_disabled"
+        android:contentDescription="Search (not available yet)">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_tool_search"
+            android:tint="@color/pb_tool_disabled_icon" />
+    </FrameLayout>
+
+    <!-- Voice: inactive placeholder -->
+    <FrameLayout
+        android:id="@+id/tool_voice"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/bg_tool_disabled"
+        android:contentDescription="Voice (not available yet)">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_tool_mic"
+            android:tint="@color/pb_tool_disabled_icon" />
+    </FrameLayout>
+</LinearLayout>

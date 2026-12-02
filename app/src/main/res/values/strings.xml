@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Project Bar</string>
+    <string name="channel_name">Project Bar</string>
+    <string name="channel_description">Persistent notification containing interactive Project Bar tools.</string>
+
+    <string name="collapsed_hint">Tap Calculator to start</string>
+    <string name="collapsed_calculator_ready">Calculator ready · expand to use</string>
+    <string name="collapsed_calculator_value">Calculator · %1$s</string>
+
+    <string name="main_title">Project Bar</string>
+    <string name="main_description">Project Bar turns a persistent notification into a small interactive tool environment. Use tools straight from your notification shade, without opening this app.</string>
+    <string name="status_enabled">Project Bar: Enabled</string>
+    <string name="status_disabled">Project Bar: Disabled</string>
+    <string name="status_enabled_missing">Project Bar: Enabled, but the notification is not showing</string>
+    <string name="permission_status">Notification permission: %1$s</string>
+    <string name="tool_status">Active tool: %1$s</string>
+    <string name="tool_none">None</string>
+    <string name="tool_calculator">Calculator</string>
+
+    <string name="perm_granted">Granted</string>
+    <string name="perm_not_granted">Not granted</string>
+    <string name="perm_disabled_in_settings">Blocked in system settings</string>
+    <string name="perm_channel_disabled">Channel disabled</string>
+    <string name="perm_detail_not_granted">Project Bar cannot show its notification until you allow notifications.</string>
+    <string name="perm_detail_disabled">Notifications for this app are turned off in Android settings, so Project Bar cannot be displayed.</string>
+    <string name="perm_detail_channel">The Project Bar notification channel is turned off in Android settings.</string>
+
+    <string name="action_enable">Enable Project Bar</string>
+    <string name="action_restore">Restore Project Bar</string>
+    <string name="action_disable">Disable Project Bar</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_open_settings">Open settings</string>
+
+    <string name="perm_rationale_title">Allow notifications</string>
+    <string name="perm_rationale_message">Project Bar uses a persistent notification to provide quick access to interactive tools directly from your notification shade. Allow notifications to enable Project Bar.</string>
+    <string name="perm_denied_message">Notification permission was denied, so Project Bar is not running. You can allow it in the app\'s notification settings.</string>
+    <string name="notifications_disabled_message">Notifications for Project Bar are turned off in Android settings. Turn them on to use Project Bar.</string>
+    <string name="channel_blocked_message">The Project Bar notification channel is turned off. Turn it on in the notification settings to use Project Bar.</string>
+    <string name="settings_dialog_title">Notifications are off</string>
+
+    <string name="howto_title">How to use</string>
+    <string name="howto_body">1. Tap Enable Project Bar.\n2. Open your notification shade and find Project Bar.\n3. Tap the Calculator icon.\n4. Expand the notification (pull it down or tap the arrow) to use the calculator keypad.\n\nTip: if the notification disappears, come back here and tap Enable / Restore.</string>
+</resources>

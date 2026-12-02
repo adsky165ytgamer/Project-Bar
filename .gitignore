@@ -1,0 +1,18 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+app/build/
+
+# Android signing material — never commit release secrets.
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.idsig
+*keystore*credentials*.txt
+
+# Local release/build artifacts.
+*.apk
+*.aab
